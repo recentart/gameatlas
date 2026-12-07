@@ -8263,5 +8263,49 @@
     "sourceUrl": "https://www.candycrush.com/",
     "embedAllowed": false,
     "added": "2026-09-25"
+  },
+  {
+    "slug": "hiddeno",
+    "title": "HiddenO",
+    "developer": "Foreducator",
+    "released": 2026,
+    "summary": "Pick yes or no and guess how many friends will choose yes in a browser game for 3–12.",
+    "description": "Choose O (yes) or X (no) for each question, then predict the room’s total O answers, including yourself. The shared reveal shows the total, and an exact guess scores. Create an invitation link for friends, or try the controls in a bot practice round. Available in English and Korean.",
+    "players": {
+      "min": 3,
+      "max": 12,
+      "online": 12
+    },
+    "modes": [
+      "online-pvp",
+      "turn-based"
+    ],
+    "genres": [
+      "party",
+      "casual"
+    ],
+    "platforms": [
+      "browser",
+      "mobile"
+    ],
+    "price": "free",
+    "downloadRequired": false,
+    "accountRequired": false,
+    "accountNote": "The basic game is available without signing in. Member-only secret themes require the host to sign in.",
+    "controllerSupport": false,
+    "keyboardSupport": false,
+    "mobileFriendly": true,
+    "familyFriendly": true,
+    "sessionLength": "10-30",
+    "controls": "Tap or click O or X, then tap or click an O count.",
+    "tags": [
+      "social guessing",
+      "room link",
+      "party"
+    ],
+    "sourceName": "Official site",
+    "sourceUrl": "https://www.hiddeno.com/en",
+    "embedAllowed": false,
+    "added": "2026-12-08"
   }
 ]
